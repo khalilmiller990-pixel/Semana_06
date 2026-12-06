@@ -20,7 +20,7 @@ Aplicación de escritorio Windows Forms para administrar categorías y subcatego
 
 Database=AdventureWorks2025;Trusted_Connection=True;TrustServerCertificate=True;"
 dotnet run --project .\Semana_06\Semana_06.csproj
-```
+
 ## Funcionalidad
 
 - Listar, crear, editar y eliminar categorías.
